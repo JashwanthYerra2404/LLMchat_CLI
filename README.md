@@ -18,7 +18,7 @@ LLMchat_CLI is a command-line interface (CLI) application that allows users to i
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/LLMchat_CLI.git
+   git clone https://github.com/JashwanthYerra2404/LLMchat_CLI.git
    cd LLMchat_CLI
    ```
 
